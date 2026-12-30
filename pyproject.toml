@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tieba-chatroom"
+version = "0.1.0"
+description = "基于 aiotieba、FastAPI 和 pywebview 的贴吧聊天室桌面客户端"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiotieba==4.9.0",
+    "fastapi==0.168.3",
+    "uvicorn==0.58.0",
+    "pywebview==6.2.1",
+    "itsdangerous==2.2.0",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller==6.22.3",
+]

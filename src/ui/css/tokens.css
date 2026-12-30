@@ -1,0 +1,159 @@
+:root {
+    --bg: #f4f6fb;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --border: #e5e7eb;
+    --danger: #dc2626;
+    --danger-hover: #b91c1c;
+    --success-bg: #ecfdf5;
+    --success-text: #047857;
+    --self-bubble: #2563eb;
+    --other-bubble: #f3f4f6;
+}
+
+/* 深色主题变量 */
+[data-theme="dark"] {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --primary: #3b82f6;
+    --primary-hover: #2563eb;
+    --border: #334155;
+    --danger: #ef4444;
+    --danger-hover: #dc2626;
+    --success-bg: #064e3b;
+    --success-text: #6ee7b7;
+    --self-bubble: #2563eb;
+    --other-bubble: #334155;
+}
+
+/* 深色模式下需要微调背景的局部组件 */
+[data-theme="dark"] .user-info-wrap,
+[data-theme="dark"] .room-group-header,
+[data-theme="dark"] .history-bar,
+[data-theme="dark"] .profile-sign,
+[data-theme="dark"] .withdraw-preview,
+[data-theme="dark"] .switch-account-card,
+[data-theme="dark"] .account-item {
+    background: #0f172a;
+    border-color: var(--border);
+    color: var(--text);
+}
+
+[data-theme="dark"] .user-profile-card,
+[data-theme="dark"] .modal,
+[data-theme="dark"] .forum-card,
+[data-theme="dark"] .room-item,
+[data-theme="dark"] input[type="text"],
+[data-theme="dark"] input[type="password"] {
+    background: var(--card);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+[data-theme="dark"] .forum-card.active,
+[data-theme="dark"] .room-item.active,
+[data-theme="dark"] .account-item.active {
+    background: rgba(59, 130, 246, 0.18);
+    border-color: var(--primary);
+}
+
+[data-theme="dark"] .room-item:hover,
+[data-theme="dark"] .account-item:hover {
+    background: #273449;
+}
+
+[data-theme="dark"] .chat-body-wrapper {
+    background: #0b1220;
+}
+
+[data-theme="dark"] .msg-system {
+    background: #1e293b;
+    color: var(--muted);
+}
+
+[data-theme="dark"] .tag,
+[data-theme="dark"] button.secondary {
+    background: #334155;
+    color: var(--text);
+    border-color: #475569;
+}
+
+[data-theme="dark"] button.secondary:hover {
+    background: #475569;
+}
+
+[data-theme="dark"] .staged-image-bar {
+    background: rgba(59, 130, 246, 0.12);
+    border-color: #3b82f6;
+}
+
+[data-theme="dark"] .staged-title {
+    color: #93c5fd;
+}
+
+[data-theme="dark"] .staged-sub {
+    color: #60a5fa;
+}
+
+[data-theme="dark"] .user-info-wrap:hover {
+    background: #273449;
+    border-color: #475569;
+}
+
+[data-theme="dark"] .profile-info-row {
+    color: #cbd5e1;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: auto;
+}
+
+input[type="text"], input[type="password"] {
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background: #fff;
+}
+
+input:focus { border-color: var(--primary); }
+input:disabled { background: #f3f4f6; color: #9ca3af; cursor: not-allowed; }
+
+button {
+    height: 36px;
+    padding: 0 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    background: var(--primary);
+    color: #fff;
+    transition: background 0.15s;
+}
+
+button:hover { background: var(--primary-hover); }
+button.secondary {
+    background: #f3f4f6;
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+button.secondary:hover { background: #e5e7eb; }
+button.danger {
+    background: var(--danger);
+    color: #fff;
+}
+button.danger:hover { background: var(--danger-hover); }
+button:disabled { opacity: 0.55; cursor: not-allowed; }
